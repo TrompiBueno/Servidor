@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Servidor no encontrado</title>
+<style>
+  /* Estilo general */
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #000;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .contenedor {
+    max-width: 600px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 10px 0;
+  }
+
+  .cuadro {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 15px 0;
+    text-align: left;
+    font-size: 13px;
+    background-color: #f9f9f9;
+  }
+
+  .botones {
+    margin-top: 20px;
+  }
+
+  button {
+    padding: 8px 15px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+
+  .azul { background-color: #007bff; color: white; }
+  .gris { background-color: #e0e0e0; color: black; }
+</style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Uf. Tenemos problemas para encontrar ese sitio.</h1>
+    <p>Firefox no puede proteger su solicitud de la dirección de este sitio a través de nuestro proveedor de DNS seguro. Éste es el motivo:</p>
+    <div class="cuadro">
+      Este sitio web no fue encontrado por mozilla.cloudflare-dns.com.<br>
+      <a href="#">Más información…</a>
+    </div>
+    <p>Puede continuar con su servicio de DNS predeterminado. Sin embargo, un tercero podría ser capaz de ver los sitios web que visite.</p>
+    <div class="botones">
+      <button class="azul">Reintentar</button>
+      <button class="gris">Continuar siempre para este sitio</button>
+      <button class="gris">Cambiar la configuración de DNS</button>
+    </div>
+  </div>
+</body>
+</html>
